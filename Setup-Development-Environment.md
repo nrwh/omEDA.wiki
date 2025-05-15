@@ -10,9 +10,9 @@
 # 2. Visual Studio Code Setup
 1. Download & install VS Code: https://code.visualstudio.com/download
 2. Install Extensions:
-2.1 C/C++ by Microsoft
-2.2 C/C++ Themes by Microsoft
-2.3 Code Runner by Jun Han
+    - C/C++ by Microsoft
+    - C/C++ Themes by Microsoft
+    - Code Runner by Jun Han
 
 # 3. raylib
 1. Download and install raylib: [raylib-5.5_win64_mingw-w64.zip](https://github.com/raysan5/raylib/releases/download/5.5/raylib-5.5_win64_mingw-w64.zip)
